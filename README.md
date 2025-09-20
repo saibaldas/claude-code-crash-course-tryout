@@ -1,1 +1,0 @@
-# claude-code-crash-course-tryout
